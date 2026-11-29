@@ -78,7 +78,7 @@ C++                                56 hrs 2 mins         █▓░░░░░�
 ### 社交媒体
 [![哔哩哔哩](https://img.icons8.com/color/48/000000/bilibili.png)](https://space.bilibili.com/1775320924)
 [![QQ](https://img.icons8.com/color/48/000000/qq.png)](https://qm.qq.com/q/QDKeqYb7iy)
-[![Twitter/X](https://img.icons8.com/color/48/000000/twitterx.png)](https://x.com/wngrn12579745)
+[![Twitter/X](https://img.icons8.com/color/48/000000/twitterx.png)](https://x.com/wr5464)
 
 <!-- 
   如果你看到这个，祝你今天写出无bug的代码
