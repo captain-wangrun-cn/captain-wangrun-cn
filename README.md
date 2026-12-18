@@ -31,13 +31,13 @@
 <!--START_SECTION:waka-->
 
 ```python
-Total Time: 917 hrs 28 mins
+Total Time: 924 hrs 51 mins
 
-Python                             387 hrs 14 mins       █████████▓░░░░░░░░░░░░░░░   38.20 %
-Markdown                           160 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.81 %
-Other                              96 hrs 7 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.48 %
-Lua                                60 hrs 35 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
-C++                                56 hrs 8 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.54 %
+Python                             390 hrs 9 mins        █████████▓░░░░░░░░░░░░░░░   38.18 %
+Markdown                           161 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.77 %
+Other                              97 hrs 5 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.50 %
+Lua                                61 hrs 27 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.01 %
+C++                                56 hrs 16 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.51 %
 ```
 
 <!--END_SECTION:waka-->  
